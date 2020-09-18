@@ -1,14 +1,14 @@
 # vCar High Level Structure
 
-The entire vCar application consists of 4 components:
-* vCar Server
-* vCar Embedded
-* vCar Components
-* vCar Web Interface
-
-| Element            | Description                                                                                                                                                           |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| vCar Embedded      | The vCar embedded submodule is used within vCar components in order to parse and send CAN messages to/from the CAN bus.                                               |
-| vCar Components    | vCar components emulate real world ECUs used in the vehicles, vCar comes with prebuilt with basic components and also a template to create your own.                  |
-| vCar Web Interface | The Web Interface is built for easy UI control of the vCar server and a comprehensive real time view of the component states.                                         |
-| vCar Server        | The vCar server is the centre of this whole architecture, all of the vCar embedded components will connect to the server in order to send and/or receive CAN signals. |
+The vCar platform allows for 3 points of entry along with varried degree of control. They are as follows in order of increasing control
+ * vCar Frontend
+ 	 * This layer is available through a public website which allows the user to use predetermined car models by sending CAN messages from the frontend.
+ 	 * This is intended to be used for quickly testing a few CAN messages.
+ 	 * vCar Frontend implements vCar API.
+ * vCar API
+ 	 * This layer is available as public API who's documentation can be found in the #vCar-API.md wiki page.
+ 	 * This is intended to be used for light weight application development without needing to compute the operations of a vehicle's CAN system locally.
+ 	 * vCar API implements vCar Embedded
+ * vCar Embedded
+ 	 * This layer is available as a locally hostable C++ library who's documentation can be found in the #vCar-Embedded.md iki page.
+ 	 * This is intended to be used as a virtual network of CAN BUS systems which represent a car hosted locally. CAN messages can be sent to this virtual car directly from the program which implements it or from any other program which can connect to the virtual CAN network.
