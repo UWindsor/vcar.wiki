@@ -10,17 +10,12 @@ Get an email linked auth token
 ```
 {
     "email": <user email>,
-    "password": <user password>,
-    "token": <auth token> (Optional)
+    "password": <user password>
 }
 ```
 
-### Response Payload
-```
-{
-	"token": <new auth token>
-}
-```
+### Response
+Auth token is sent to email.
 
 ## POST /api/v1/vehicles
 Register a new vehicle on the server. Each email is limited to 5 vehicles.
@@ -34,12 +29,8 @@ Register a new vehicle on the server. Each email is limited to 5 vehicles.
 }
 ```
 
-### Response Payload
-```
-{
-	"vid": <vehicle id>
-}
-```
+### Response
+Vehicle ID is sent to email.
 
 ## GET /api/v1/vechicles/{vid}
 Get the state of a vehicle
