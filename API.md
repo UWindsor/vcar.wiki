@@ -36,4 +36,7 @@ Vehicle ID is sent to email.
 Get the state of a vehicle
 
 ## UPDATE /api/v1/vehicles/{vid}
-Send message to vehicle
+Send a CAN message to vehicle
+
+## DELETE /api/v1/vehicles/{vid}
+Delete vechicle
