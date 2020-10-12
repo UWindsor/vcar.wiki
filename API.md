@@ -25,7 +25,7 @@ Register a new vehicle on the server. Each email is limited to 5 vehicles.
 {
 	"email": <user email>,
 	"token": <auth token>,
-	"type": <vehicle type>
+	"vtype": <vehicle type>
 }
 ```
 
